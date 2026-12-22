@@ -1,14 +1,15 @@
 # Changelog 
 
-- Update MANIFEST.csv (2026-12-22) [e585d61]
-
 ## FIXED
 - Update export-profile.md (2026-12-22) [098d0f6]
 - Fix LUFS of the all audio files (2026-12-22) [96a5e9f]
 - Fix all PNG size to 512px (2026-12-22) [d06a4c7]
 - Rename file to be in the correct format exported to export (2026-12-22) [1bebc1b]
-
-
+## Create  & Update
+- Create qa-result-summary.md (2026-12-22) [3020b67]
+- Update README.md (2026-12-22) [1c1c9dc]
+- Update CHANGELOG.md (2026-12-22) [a8e7cee]
+- Update MANIFEST.csv (2026-12-22) [e585d61]
 - Update export-profile.md audio (2026-12-22) [7586d23]
 - Create order-bell_v01_approved_exported.ogg (2026-12-22) [6fd1f43]
 - Update export-profile.md audio (2026-12-22) [f57e125]
