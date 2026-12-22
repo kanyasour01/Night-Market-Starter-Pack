@@ -68,4 +68,15 @@
 | Compression | 192kbits (Q6) | 
 | File name | bubble-pop_v01_approved_exported.ogg | 
 | Destination | D:\Night Market Starter Pack\exports | 
-| Tool and version | Audacity and Version 1 | 
+| Tool and version | Audacity 4.0 and Version 1 | 
+
+| Setting | Audio |
+|---|---|
+| Format | OGG File |
+| Size / sample rate | 44100 Hz | 
+| Colour / level |-23LUFS |
+| Compression | 192kbits (Q6) | 
+| File name | coin-clink_v01_approved_exported.ogg | 
+| Destination | D:\Night Market Starter Pack\exports | 
+| Tool and version | Audacity 4.0 and Version 1 | 
+
