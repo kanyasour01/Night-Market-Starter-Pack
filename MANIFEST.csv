@@ -1,11 +1,28 @@
-file,version,status,owner,notes
-boba-slime_v01_approved.png,v01,approved,,
-dumpling-ghost_v01_approved.png,v01,approved,,
-noodle-imp_v01_approved.png,v01,approved,,
-mango-bat_v01_approved.png,v01,approved,,
-chili-sprite_v01_approved.png,v01,approved,,
-tofu-golem_v01_approved.png,v01,approved,,
-order-bell_v01_approved.wav,v01,approved,,
-coin-clink_v01_approved.wav,v01,approved,,
-bubble-pop_v01_approved.wav,v01,approved,,
-market-theme_v01_approved.wav,v01,approved,,
+filepath,version,file type,size,owner,status,notes
+D:\Night Market Starter Pack\source\dumpling-ghost_v01_approved.png,v01,PNG,16.4KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\mango-bat_v01_approved.png,v01,PNG,56.2KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\market-theme_v01_approved.wav,v01,WAV,12.9KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\noodle-imp_v01_approved.png,v01,PNG,54.4KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\order-bell_v01_approved.wav,v01,WAV,15.2KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\tofu-golem_v01_approved.png,v01,PNG,17.4KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\boba-slime_v01_approved.png,v01,PNG,450KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\bubble-pop_v01_approved.wav,v01,WAV,13.0KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\chili-sprite_v01_approved.png,v01,PNG,112KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\source\coin-clink_v01_approved.wav,v01,WAV,10.6KB,Sokanya Sour,approve,source file
+D:\Night Market Starter Pack\exports\boba-slime_v01_approved_export.png,v01,PNG,37.0KB,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\exports\bubble-pop_v01_approved_export.ogg,v01,OGG,9.44KB,Sokanya Sour,export,"LUFS, Compression, Quality, file type to .ogg and export"
+D:\Night Market Starter Pack\exports\chili-sprite_v01_approved_export.png,v01,PNG,16.7Kb,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\exports\coin-clink_v01_approved_export.ogg,v01,OGG,7.29KB,Sokanya Sour,export,"LUFS, Compression, Quality, file type to .ogg and export"
+D:\Night Market Starter Pack\exports\dumpling-ghost_v01_approved_export.png,v01,PNG,27.6KB,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\exports\mango-bat_v01_approved_export.png,v01,PNG,32.2KB,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\exports\market-theme_v01_approved_export.ogg,v01,OGG,22.2KB,Sokanya Sour,export,"LUFS, Compression, Quality, file type to .ogg and export"
+D:\Night Market Starter Pack\exports\noodle-imp_v01_approved_export.png,v01,PNG,27.1KB,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\exports\order-bell_v01_approved_export.ogg,v01,OGG,11.0KB,Sokanya Sour,export,"LUFS, Compression, Quality, file type to .ogg and export"
+D:\Night Market Starter Pack\exports\put-exports-here.txt,NA,TXT,36 bytes,Sokanya Sour,NA,Text file
+D:\Night Market Starter Pack\exports\tofu-golem_v01_approved_export.png,v01,PNG,18.4KB,Sokanya Sour,export,Resize pixels and export
+D:\Night Market Starter Pack\docs\export-profile.md,v01,md,3.04KB,Sokanya Sour,NA,Updated export-profile with files setting
+D:\Night Market Starter Pack\.gitattributes,NA,git,66 bytes,Sokanya Sour,NA,Git attributes
+D:\Night Market Starter Pack\.gitignore,NA,git,7.19KB,Sokanya Sour,NA,Git ignore
+D:\Night Market Starter Pack\CHANGELOG.md,v01,md,1.60KB,Sokanya Sour,NA,Update changelog on any changes/commit being made
+D:\Night Market Starter Pack\MANIFEST.csv,v01,csv,2.26KB,Sokanya Sour,NA,Update file status 
+D:\Night Market Starter Pack\README.md,v01,md,29 bytes,Sokanya Sour,NA,Update what the project is about
