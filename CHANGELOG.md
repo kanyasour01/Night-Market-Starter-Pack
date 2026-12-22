@@ -1,5 +1,7 @@
 # Changelog 
 
+- Update MANIFEST.csv (2026-12-22) [e585d61]
+
 ## FIXED
 - Update export-profile.md (2026-12-22) [098d0f6]
 - Fix LUFS of the all audio files (2026-12-22) [96a5e9f]
